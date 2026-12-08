@@ -6,7 +6,7 @@
 
 | Phase | Objectif | Principaux livrables | Critère de sortie |
 |---|---|---|---|
-| 0 | Cadrage et conception | Recherche, vision, catalogue, MVP, PRD, décisions à instruire | Périmètre, critères et hypothèses approuvés |
+| 0 | Cadrage fonctionnel terminé | Recherche, vision, catalogue, MVP et PRD | Périmètre retenu et hypothèses à mesurer consignées |
 | 1 | MVP Desktop Windows | Projet local, média, timeline, aperçu, titres, audio, récupération et export | Scénarios MVP validés sur le poste de référence hors ligne |
 | 2 | Première stable Windows | Robustesse des formats et pilotes, accessibilité renforcée, proxys, sous-titrage manuel, archivage | Corpus représentatif, conformité de distribution et reprise validés |
 | 3 | Montage avancé | Couleur, animation, mixage, effets, interopérabilité et exports par lots | Chaque flux avancé dispose d’une validation adaptée et conserve les projets de référence |
@@ -18,7 +18,7 @@
 
 ## 2. Dépendances de décision
 
-La validation du [PRD](docs/product/PRD.md) précède les décisions d’architecture. La vérification des droits de distribution et de la matrice des codecs précède l’adoption du profil d’export. Le projet adopte la [licence MIT](LICENSE). L’ouverture publique reste soumise à l’autorisation de publication. Les versions ultérieures dépendent des résultats du MVP et des retours utilisateurs.
+La phase 1 commence par la [qualification de la stack](docs/architecture/adr/0001-windows-mvp-stack.md). La vérification des droits de distribution et de la matrice des codecs précède l’adoption du profil d’export. Le projet adopte la [licence MIT](LICENSE). L’ouverture publique reste soumise à l’autorisation de publication. Les versions ultérieures dépendent des résultats du MVP et des retours utilisateurs.
 
 ## 3. Traçabilité
 

@@ -1,6 +1,6 @@
 # Product Requirements Document · MeeVideo
 
-**Statut** · Cadrage fonctionnel retenu dans le cadre de l’arbitrage délégué
+**Statut** · Cadrage fonctionnel clôturé, exigences de référence du MVP Windows
 
 **Produit** · MeeVideo, BisaMi AI
 
@@ -20,7 +20,7 @@ Maîtriser sa vidéo, des sources jusqu’au fichier partagé. Développer progr
 
 ## 4. Objectifs et non-objectifs
 
-Livrer un flux Windows mono-utilisateur, local et non destructif avec une sortie 1080p. Le MVP exclut la coédition, la synchronisation de comptes, l’IA, la capture intégrée, les extensions, le HDR, le multicaméra et le portage. La 4K et les proxys sont reportés. La pile, le moteur et les codecs distribués attendent validation.
+Livrer un flux Windows mono-utilisateur, local et non destructif avec une sortie 1080p. Le MVP exclut la coédition, la synchronisation de comptes, l’IA, la capture intégrée, les extensions, le HDR, le multicaméra et le portage. La 4K et les proxys sont reportés. Les essais techniques qualifieront la [stack privilégiée](../architecture/adr/0001-windows-mvp-stack.md) et la faisabilité de l’export.
 
 ## 5. Utilisateurs et personas
 
@@ -166,7 +166,7 @@ Un parcours local limité à quelques formats peut couvrir un premier montage ut
 2. Qualifier la cadence variable sur des rushes de téléphone. Un média hors matrice doit produire un motif exploitable et préserver la session.
 3. Vérifier la faisabilité et les droits de distribution de MP4/H.264/AAC avant l’adoption du profil d’export.
 4. Mesurer les objectifs de réactivité, d’export et de reprise avant de fixer la configuration minimale et de confirmer les seuils de sortie.
-5. Instruire les décisions de stack, de moteur multimédia et de format de projet lors de la phase suivante. Confirmer le propriétaire technique GitHub et obtenir l’autorisation avant publication.
+5. Qualifier la [stack et le format de projet proposés](../architecture/adr/0001-windows-mvp-stack.md) avant de lancer l’implémentation. Appliquer la [configuration GitHub](../development/GITHUB_SETUP.md) après autorisation de publication.
 
 ## 25. Perspectives d’évolution
 

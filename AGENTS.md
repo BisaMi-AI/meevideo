@@ -22,4 +22,4 @@ Cibler Windows d’abord et documenter les dépendances spécifiques à la plate
 
 ## 6. Ressources
 
-Réserver `assets/` aux ressources nécessaires au logiciel. Garder les chartes de marque, supports de communication et documents de branding hors dépôt. Toute modification de l’identité requiert une validation.
+Placer les ressources propres à chaque application dans son dossier, par exemple sous `apps/desktop/assets/`. Y conserver les ressources nécessaires au logiciel. Garder les chartes de marque, supports de communication et documents de branding hors dépôt. Toute modification de l’identité requiert une validation.
