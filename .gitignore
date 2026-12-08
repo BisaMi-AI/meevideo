@@ -1,0 +1,16 @@
+# Fichiers locaux et secrets
+.env
+.env.*
+!.env.example
+*.local
+*.log
+
+# Métadonnées du poste
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Sauvegardes temporaires
+*.swp
+*.tmp
+*~

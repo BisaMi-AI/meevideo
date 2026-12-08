@@ -1,0 +1,33 @@
+name: Repository checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  repository-checks:
+    name: Repository hygiene
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Check tracked files
+        env:
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: core.whitespace
+          GIT_CONFIG_VALUE_0: blank-at-eol,blank-at-eof,space-before-tab
+        run: |
+          empty_tree="$(git hash-object -t tree /dev/null)"
+          git diff --check "$empty_tree" HEAD
+          for path in README.md LICENSE AGENTS.md CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md ROADMAP.md CHANGELOG.md; do
+            test -s "$path" || { echo "::error file=$path::Required file is missing or empty"; exit 1; }
+          done
